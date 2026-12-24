@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=1000&color=39D353&center=true&vCenter=true&width=680&height=60&lines=%3E+whoami;Rafa%C5%82+K%C5%82osek;Senior+Angular+Developer+%2F+Tech+Lead" alt="Rafał Kłosek — Senior Angular Developer / Tech Lead" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="880" alt="Rafał Kłosek, Team / Tech Lead, Senior Angular Developer. Under each letter of the name is the codon of its amino acid." />
+</picture>
 
 `15 years in IT · 10+ years as a developer · Angular 22 · Nx · NgRx SignalStore · Rust · Team & Tech Lead`
 
@@ -14,7 +17,7 @@
 
 ---
 
-I lead a 6-person frontend team at **media-press.tv**, where for the last decade I've been building one large platform —
+I lead a 9-person frontend team at **media-press.tv**, where for the last decade I've been building one large platform —
 today a big **Angular 22 / Nx** monorepo with **NgRx SignalStore**, signals, Signal Forms and zoneless change detection.
 My path runs from software testing → .NET fullstack → modern Angular architecture, including migrating legacy
 AngularJS & Silverlight systems. I care about clean architecture, code quality, and growing the people around me.
@@ -36,6 +39,7 @@ and co-authored a scientific paper on biodegradable shape-memory polymers. 🧬
 ![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=redux&logoColor=white)
 ![Nx](https://img.shields.io/badge/Nx-143055?style=flat-square&logo=nx&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -50,7 +54,7 @@ and co-authored a scientific paper on biodegradable shape-memory polymers. 🧬
 | Project | What it does |
 |---|---|
 | [**RustyPace**](https://github.com/4zriel/RustyPace) · Rust · Ratatui | Terminal client for time reporting — fast, keyboard-driven time logging against Azure DevOps work items in 7pace Timetracker, without leaving the terminal. |
-| **Ogniwo** · Rust · *in active development* | Bridge between AI agents and Azure DevOps — feeds agents context from work items and pull requests via the ADO REST API, so they can do code review with the full task context and help manage tasks. |
+| **Ogniwo** · Rust · *co-built, in active development* | Bridge between AI agents and Azure DevOps — feeds agents context from work items and pull requests via the ADO REST API, so they can do code review with the full task context and help manage tasks. |
 
 <details>
 <summary><b>💼 Experience — <code>git log --oneline</code></b></summary>
@@ -64,7 +68,7 @@ a1b9f3c  (07.2022 – present)  Team / Tech Lead — Senior Angular Developer @ 
 ```
 
 **Team / Tech Lead — Senior Angular Developer** · _07.2022 – present_
-- Lead & mentor a 6-person frontend team — planning, coordinating work, and owning project delivery
+- Lead & mentor a 9-person frontend team — planning, coordinating work, and owning project delivery
 - Own the frontend architecture: Angular 22+, Nx monorepo, NgRx state management, shared component libraries
 - Define & enforce code standards: code review, linting, PR policy, shared conventions
 - Shape the technical roadmap and collaborate with the .NET backend team on API design
@@ -84,7 +88,7 @@ _Full interactive timeline (all roles, PL/EN) → [4zriel.github.io](https://4zr
 ### 🎤 Speaking
 
 - **Hubert AI Days** (internal, media-press.tv) — *How to use AI coding agents on a big codebase and stay alive*
-- 
+
 </details>
 
 <details>
@@ -101,7 +105,7 @@ _Full interactive timeline (all roles, PL/EN) → [4zriel.github.io](https://4zr
 
 <br/>
 
-Prowadzę 6-osobowy zespół frontendowy w **media-press.tv**, gdzie od dekady rozwijam jedną dużą platformę — dziś
+Prowadzę 9-osobowy zespół frontendowy w **media-press.tv**, gdzie od dekady rozwijam jedną dużą platformę — dziś
 to duże monorepo **Angular 22 / Nx** z **NgRx SignalStore**, signals, Signal Forms i zoneless change detection.
 Moja ścieżka wiedzie od testowania, przez fullstack w .NET, do nowoczesnej architektury Angulara, łącznie
 z migracją systemów legacy (AngularJS, Silverlight). Zależy mi na czystej architekturze, jakości kodu i rozwoju zespołu.
